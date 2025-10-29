@@ -1,0 +1,147 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Styling */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Ensure full height */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0; /* Reset margin */
+    padding: 0; /* Reset padding */
+    display: flex;
+    flex-direction: column; /* Ensures header, main, and footer are stacked */
+    min-height: 100vh; /* Makes body take up full viewport height */
+}
+
+/* Header Styling */
+header {
+    width: 100%;
+    background: #6A9C89; /* Consistent theme color */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin: 0; /* Ensure no margin */
+}
+
+/* Main Content */
+main {
+    flex: 1; /* Allows main section to expand */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 0; /* Ensure no margin */
+}
+
+/* Feedback Form Styling */
+.feedback-form {
+    width: 60%;
+    background: linear-gradient(90deg, #caafce, #ffffff);
+    padding: 30px;
+    box-shadow: 0 0 10px #000000;
+    border-radius: 10px;
+    margin: 0 auto; /* Center the form and remove extra space */
+}
+
+.feedback-form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #000000;
+    margin-top: 0; /* Ensure no extra space above the heading */
+}
+
+.feedback-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"],
+.feedback-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: 0.3s ease-in-out;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+    border-color: #FFA725;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.feedback-form .radio-group,
+.feedback-form .checkbox-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.feedback-form .rating {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.feedback-form .rating input[type="radio"] {
+    margin-right: 5px;
+}
+
+.feedback-form .rating label {
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.feedback-form button {
+    background-color: #FFA725;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    width: 100%;
+    transition: 0.3s ease-in-out;
+}
+
+.feedback-form button:hover {
+    background-color: #8b5400;
+}
+
+.required {
+    color: red;
+}
+
+.rating-scale {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .feedback-form {
+        width: 95%; /* Adjust form width for smaller screens */
+        padding: 20px;
+    }
+}

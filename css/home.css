@@ -1,0 +1,152 @@
+#opening {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  background: linear-gradient(90deg, #caafce, #ffffff);
+  padding: 20px; 
+  border-radius: 20px;
+}
+
+
+#opening_text {
+  font-size: 70px; 
+  font-weight: bold;
+  max-width: 40%;
+}
+
+
+#opening_image {
+    width: 65%; 
+    max-width: 900px; 
+    height: auto;
+    border-radius: 20px;
+    margin-left: auto;
+
+}
+
+#vid{
+  margin-top: 40px;
+  text-align: center;
+}
+
+p{
+    font-weight: bold;
+}
+
+
+.para {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 10px;
+    background: linear-gradient(90deg, #caafce, #ffffff);
+    border-radius: 20px;
+}
+
+
+.content-tiles {
+    display: flex;
+    height: 400px;
+    gap: 5px;
+}
+
+.content-tiles .tile {
+    flex: 1 1 calc(25% - 20px);
+
+    border-radius: 20px;
+    position: relative;
+
+}
+
+
+.content-tiles .tile a {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+}
+
+
+.content-tiles .tile::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    border-radius: 20px;
+}
+
+
+.content-tiles .tile h2 {
+    position: absolute;
+    width: 90%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.content-tiles .tile:hover h2 {
+    font-size: 24px;    
+}
+
+.content-tiles .tile:hover {
+  transform: scale(1.05);
+}
+
+
+
+#c1 {
+    background-image: url("../images/home/c1.1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#c2 {
+    background-image: url("../images/home/c2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#c3 {
+    background-image: url("../images/home/c3.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#c4 {
+    background-image: url("../images/home/c4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.btn-get-involved {
+    display: block;
+    width: 200px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #F3A712, #b8831a);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 20px auto; /* Center the button */
+}
+
+.btn-get-involved:hover {
+    background: linear-gradient(135deg, #F3A712, #b8831a);
+    transform: scale(1.05);
+}
+
+
+  

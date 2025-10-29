@@ -1,0 +1,422 @@
+body{
+    margin-top:20px;
+    color: #1a202c;
+    text-align: left;
+    background-color: #e2e8f0;    
+}
+
+h1{
+    text-align: center;
+}
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.profile-card {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-name {
+    margin: 10px 0;
+    font-size: 24px;
+}
+
+.user-title {
+    font-size: 18px;
+    color: #777;
+}
+
+.profile-info {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-info h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.skills p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.skill-bar {
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.skill-level {
+    height: 20px;
+    background-color: #4caf50;
+}
+
+.volunteering, .interests, .availability, .contact-me {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.volunteering h2, .interests h2, .availability h2, .contact-me h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.volunteering ul, .interests ul {
+    list-style: none;
+    padding: 0;
+}
+
+.volunteering li, .interests li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.volunteering img, .interests img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+
+.contact-me form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-me label {
+    margin-bottom: 30px;
+}
+
+.contact-me input, .contact-me textarea {
+    margin-bottom: 10px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contact-me button {
+    padding: 30px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-me button:hover {
+    background-color: #555;
+}
+
+
+.main-body {
+    padding: 15px;
+}
+
+    
+    
+.card {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: linear-gradient(90deg, #caafce, #ffffff);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* Card body styling */
+.card-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5dede;
+    border-radius: 8px;
+}
+
+#fileInput {
+    display: none;
+}
+
+/* Style the custom file upload button */
+.custom-file-button {
+    background-color: #ffffff;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 10px;
+}
+.btn-primary{
+    background-color: #000000;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 10px;
+
+}
+
+h2{
+    text-align: center;
+    position: relative;}
+
+h3{
+    text-align: center;
+position: relative;
+}
+
+    
+.profile-card {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    color:;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: auto;
+}
+
+.profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: px solid #11076d;
+    margin-bottom: 10px;
+}
+
+.upload-btn {
+    display: inline-block;
+    background-color: #045da5;
+    color: white;
+    padding: 8px 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.upload-btn:hover {
+    background-color: #45a049;
+}
+
+
+
+.shadow-none {
+    box-shadow: none!important;
+}
+
+footer {
+    width: 100%;
+    background: #6A9C89;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+body {
+   
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+ }
+ 
+ /* Profile section styling  */
+ .prof-sec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 20px auto;
+    background: linear-gradient(90deg, #caafce, #ffffff);
+    max-width: 1900px;
+    overflow: hidden;
+ }
+ 
+ /* Styling for interest images */
+ .aside-col {
+    width: 25%;
+    background: linear-gradient(90deg, #190b71, #000000);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+ }
+ 
+ /* Left column hover effect */
+ .aside-col:hover {
+    background: #af7a9e;
+    color: #000000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+ 
+ .aside-col p {
+    text-align: left;
+ }
+ 
+
+ 
+ /* Styling for profile image */
+ .aside-col img {
+    
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10px;
+ }
+ 
+ /* Profile image hover effect */
+ .aside-col img:hover {
+    transform: scale(0.7);
+    box-shadow: 0 0 15px 5px rgba(0, 0, 0, 0.5); 
+ }
+ 
+ /* Skills section styling */
+ .skills {
+    
+    background-color: #b6c1f2;
+    padding: 20px;
+    border-radius: 5px;
+    color: #000000;
+ }
+ 
+ .skill-items {
+    margin-bottom: 20px;
+ }
+ 
+ 
+ 
+ /* Skill bars container */
+ .bar-container {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    width: 100%;
+ }
+ 
+ /* Skill bar styling */
+ .bar {
+    height: 100%;
+    background:#001d37;
+    border-radius: 5px;
+ }
+ 
+ h3 img {
+    width: 30px;
+    height: auto;
+    margin-right: 10px;
+ }
+ 
+ /* Sub-heading styling for sections */
+ .sub-head {
+    
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    margin: 0;
+ }
+ 
+ 
+ .center-col {
+    
+    width: 45%;
+    padding: 20px;
+    box-sizing: border-box;
+ }
+ 
+ /* Styling for content sections */
+ .section, .section2 {
+   
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease, color 0.3s ease;
+ 
+ }
+
+ .card-contact{
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    
+    border-radius: 10px;
+ }
+
+ .card-contact-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+ }
+
+ .card-contact-body :hover{
+    background: #524e4e;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+ }
+ 
+ .section {
+    background: #ffffff;
+ 
+ }
+ 
+ .section:hover {
+    background: linear-gradient(135deg, #67687c, #1d1b1b);
+    color: rgb(255, 255, 255);
+ }
+ 
+ .interests-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+ }
+ 
+ .interests-list li {
+    display: flex;
+    margin-bottom: 10px;
+    margin-left: 20px; 
+ }
+ 
+ /* Styling for interest images */
+ .interests-list img {
+    width: 30px; 
+    height: 30px; 
+    margin-right: 10px;
+ }
+ 
+ .interests-list p {
+    margin: 0; 
+ }
+ 
